@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Oswald:wght@500&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-yt-red: #FF0000;
+  --color-yt-bg: #0F0F0F;
+  --color-yt-hover: #272727;
+  --color-yt-border: #3F3F3F;
+  --color-yt-text: #F1F1F1;
+  --color-yt-textSub: #AAAAAA;
+}
+
+@layer base {
+  body {
+    @apply bg-yt-bg text-yt-text m-0 overflow-x-hidden;
+    font-family: 'Roboto', "Arial", sans-serif;
+  }
+}
+
+/* Custom Scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #717171;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a0a0a0;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
